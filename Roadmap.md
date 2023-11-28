@@ -1,1 +1,1 @@
-*WIP*
+See the [open issues](https://github.com/vx-clutch/vrc-python-app/issues) for a list of proposed features (and known issues).
