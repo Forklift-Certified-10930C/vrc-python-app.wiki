@@ -1,7 +1,5 @@
   * [Home](https://github.com/vx-clutch/vrc-python-app/wiki/Home)
   * [Installation](https://github.com/vx-clutch/vrc-python-app/wiki/Installation)
   * [Usage](https://github.com/vx-clutch/vrc-python-app/wiki/Usage)
-    * [Tutorial mode](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Command-line-modifiers)
+    * [Tutorial](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Tutorial-mode)
   * [Roadmap](https://github.com/vx-clutch/vrc-python-app/wiki/Roadmap)
