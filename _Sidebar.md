@@ -1,1 +1,3 @@
-*WIP*
+Navigation
+
+* [Home](home)
