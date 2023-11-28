@@ -1,5 +1,5 @@
   * [Home](https://github.com/vx-clutch/vrc-python-app/wiki/Home)
   * [Installation](https://github.com/vx-clutch/vrc-python-app/wiki/Installation)
   * [Usage](https://github.com/vx-clutch/vrc-python-app/wiki/Usage)
-    * [Tutorial](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Tutorial-mode)
+    * [Tutorial](https://github.com/vx-clutch/vrc-python-app/wiki/Usage%3A-Tutorial)
   * [Roadmap](https://github.com/vx-clutch/vrc-python-app/wiki/Roadmap)
