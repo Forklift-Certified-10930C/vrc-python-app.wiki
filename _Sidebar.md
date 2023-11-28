@@ -2,4 +2,4 @@ Navigation
 
 * [Home](home)
 * [Controls](controls)
-* [Ports](port list)
+* [Ports](Port-list)
