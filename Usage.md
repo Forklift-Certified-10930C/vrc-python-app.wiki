@@ -1,1 +1,2 @@
-*WIP*
+In the `main.py` file, you will find the code that controls the robot's movements, runs autonomous routines, and manages other important functions for the VEX Over Under competition. Use `git clone https://github.com/vx-clutch/vrc-python-app.git` to clone the repository with git
+_For more examples, please refer to the [Documentation](https://github.com/vx-clutch/vrc-python-app/wiki)_
