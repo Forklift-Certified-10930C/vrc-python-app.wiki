@@ -1,12 +1,28 @@
-The Controls section provides information on manual control and autonomous routines for the VEX V5 robot.
+The Controls section provides detailed information on the functions assigned to each button and joystick on the VEX Controller.
 
-## Autonomous
+## Driver Control Functions
 
-1. Run the `autonomous()` function to execute predefined autonomous movements based on the selected team position.
+### Joysticks
 
-## Driver Control
+1. **Right Joystick (Axis 1)**: Control left and right turning.
+2. **Right Joystick (Axis 2)**: Placeholder function (customize based on your needs).
+3. **Left Joystick (Axis 3)**: Control forward and backward motion.
+4. **Left Joystick (Axis 4)**: Placeholder function (customize based on your needs).
 
-1. Execute the `driverControl()` function for manual control using the VEX Controller.
-2. Use the Controller buttons and joysticks to navigate and control the robot.
+### Buttons
 
-Explore the code and customize it according to your specific requirements.
+- **Button A**: Placeholder function (customize based on your needs).
+- **Button B**: Placeholder function (customize based on your needs).
+- **Button X**: Placeholder function (customize based on your needs).
+- **Button Y**: Placeholder function (customize based on your needs).
+- **Button R1**: Placeholder function (customize based on your needs).
+- **Button R2**: Placeholder function (customize based on your needs).
+- **Button L1**: Placeholder function (customize based on your needs).
+- **Button L2**: Placeholder function (customize based on your needs).
+
+### D-Pad
+
+- **Up Arrow**: Set drivetrain stopping mode to COAST.
+- **Down Arrow**: Set drivetrain stopping mode to BRAKE.
+- **Left Arrow**: Placeholder function (customize based on your needs).
+- **Right Arrow**: Placeholder function (customize based on your needs).
