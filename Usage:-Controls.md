@@ -11,14 +11,14 @@ The Controls section provides detailed information on the functions assigned to 
 
 ### Buttons
 
-- **Button A**: Placeholder function (customize based on your needs).
+- **Button A**: Select the team position "A" (customize based on your needs).
 - **Button B**: Placeholder function (customize based on your needs).
 - **Button X**: Placeholder function (customize based on your needs).
 - **Button Y**: Placeholder function (customize based on your needs).
-- **Button R1**: Placeholder function (customize based on your needs).
-- **Button R2**: Placeholder function (customize based on your needs).
-- **Button L1**: Placeholder function (customize based on your needs).
-- **Button L2**: Placeholder function (customize based on your needs).
+- **Button R1**: Select the team position "Red Offence" (customize based on your needs).
+- **Button R2**: Select the team position "Red Defence" (customize based on your needs).
+- **Button L1**: Select the team position "Blue Offence" (customize based on your needs).
+- **Button L2**: Select the team position "Blue Defence" (customize based on your needs).
 
 ### D-Pad
 
