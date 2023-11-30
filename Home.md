@@ -1,3 +1,9 @@
-![Screen Shot](./images/screenshot.png)
+# Home
 
-Welcome to our VRC Python Project! This document serves as a comprehensive guide to understanding our project. We've created this file with the aim of explaining how to control the robot as well as how to navigate this project.
+Welcome to the documentation for the VEX V5 Python Robot Control Code.
+
+This documentation provides information on the installation, usage, and controls of the VEX V5 robot programmed in Python.
+
+Feel free to explore the different sections to get started.
+
+[Installation](Installation.md) | [Usage](Usage.md)
