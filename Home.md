@@ -4,5 +4,5 @@ This documentation provides information on the installation, usage, and controls
 
 Feel free to explore the different sections to get started.
 
-[Installation](Installation.md) | [Usage](Usage.md)
+[Installation](https://github.com/Forklift-Certified-10930C/vrc-python-app/wiki/Installation) | [Usage](https://github.com/Forklift-Certified-10930C/vrc-python-app/wiki/Usage)
 
